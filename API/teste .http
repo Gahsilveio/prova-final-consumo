@@ -1,0 +1,16 @@
+HTTP
+
+### Cadastrar
+POST http://localhost:5000/api/consumo/cadastrar
+Content-Type: application/json
+
+{
+    "nome": "Teste",
+    "peso": 70
+}
+
+### Listar
+GET http://localhost:5000/api/consumo/listar
+
+### Listar Por Status
+GET http://localhost:5000/api/consumo/listarporstatus/Alto
